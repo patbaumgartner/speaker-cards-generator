@@ -43,7 +43,7 @@
     <commons-io.version>2.22.0</commons-io.version>
     <cyclonedx-maven-plugin.version>2.9.3</cyclonedx-maven-plugin.version>
     <!-- Keep the whole Jackson 3 stack aligned; databind 3.3 requires core 3.3. -->
-    <jackson-bom.version>3.3.0</jackson-bom.version>
+    <jackson-bom.version>3.3.1</jackson-bom.version>
     <jackson-databind.version>3.3.0</jackson-databind.version>
     <jacoco.version>0.8.16</jacoco.version>
     <java.version>21</java.version>
